@@ -1,7 +1,7 @@
 [<img src="https://about.mappls.com/images/mappls-b-logo.svg" height="60"/>](https://www.mapmyindia.com/api)
 
 
-## 2.0.0-beta — 15 Dec, 2026
+## 2.0.0-beta1 — 15 Dec, 2026
 
 ### Added
 - **Modular SDK Architecture** — Refactored the SDK into independent, specialized modules, Core initialization, session management, workday lifecycle, client and task management singletons (`WorkmateCoreManager`, `WorkmateClientManager`, `WorkmateTaskManager`).
