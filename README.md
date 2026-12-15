@@ -12,42 +12,46 @@ Workmate SDK is built for organisations that operate a distributed field workfor
 
 ## [Documentation History]()
 
-| Version | Release Date | Notes |
-|---|---|---|
-| [v1.4.0](docs/v1.4.0/README.md) | Latest | Current release |
+| Version                                     | Release Date | Notes           |
+|---------------------------------------------|--------------|-----------------|
+| [v2.0.0-beta1](docs/v2.0.0-beta1/README.md) | 15 Dec 2026  | Pre-release     |
+| [v1.4.0](docs/v1.4.0/README.md)             | 19 June 2026 | Current release |
 
 ---
 
 ## [Table of Contents]()
 
-- [Getting Started](docs/v1.4.0/GETTING-STARTED.md)
+- [Getting Started](docs/v2.0.0-beta1/GETTING-STARTED.md)
 - [Changelog](CHANGELOG.md)
 
-### Users & Authentication
-- [Initialization](docs/v1.4.0/USERS.md#initialization)
-- [Refresh Token](docs/v1.4.0/USERS.md#refresh-token)
-- [Get Movement Trail](docs/v1.4.0/USERS.md#get-movement-trail)
-- [Get User Activity](docs/v1.4.0/USERS.md#get-user-activity)
-- [Calculate Distance](docs/v1.4.0/USERS.md#calculate-distance)
-- [Get Device Location](docs/v1.4.0/USERS.md#get-device-location)
-- [Validate Geo-Fence](docs/v1.4.0/USERS.md#validate-geo-fence)
-- [Error Codes](docs/v1.4.0/USERS.md#error-codes)
-- [Error Response](docs/v1.4.0/USERS.md#error-response)
+### Setup & Authentication
+- [Initialization](docs/v2.0.0-beta1/INITIALISATION.md#initialisation)
+- [Get User Info](docs/v2.0.0-beta1/INITIALISATION.md#get-user-info)
+- [Error Codes](<docs/v2.0.0-beta1/ERROR-HANDLING.md#error-code>)
 
 ### Attendance & Workday
-- [Manage Workday](docs/v1.4.0/PLANNING.md#manage-workday)
+- [Start Work Day](docs/v2.0.0-beta1/WORKDAY.md#for-start-work-day)
+- [End Work Day](docs/v2.0.0-beta1/WORKDAY.md#for-end-work-day)
+- [Check Whether Workday Is Started](docs/v2.0.0-beta1/WORKDAY.md#to-get-workday-is-started-or-not)
+- [Get Pending Workday](docs/v2.0.0-beta1/WORKDAY.md#get-pending-workday)
 
 ### Clients
-- [Client Check-In](docs/v1.4.0/CLIENTS.md#client-check-in)
-- [Client Check-Out](docs/v1.4.0/CLIENTS.md#client-check-out)
-- [Client Check-In/Out (Deprecated)](docs/v1.4.0/CLIENTS.md#client-check-inout-deprecated)
-- [Get Client List](docs/v1.4.0/CLIENTS.md#get-client-list)
+- [Get Client List](docs/v2.0.0-beta1/CLIENTS.md#get-client-list)
+- [Client Check-In](docs/v2.0.0-beta1/CLIENTS.md#client-check-in)
+- [Client Check-Out](docs/v2.0.0-beta1/CLIENTS.md#client-check-out)
+- [Get Pending Check In Out](docs/v2.0.0-beta1/CLIENTS.md#get-pending-check-in-out)
 
 ### Tasks
-- [Get Task List](docs/v1.4.0/TASKS.md#get-task-list)
-- [Task Check-In](docs/v1.4.0/TASKS.md#task-check-in)
-- [Task Check-Out](docs/v1.4.0/TASKS.md#task-check-out)
-- [Task Check-In/Out (Deprecated)](docs/v1.4.0/TASKS.md#task-check-inout-deprecated)
+- [Get Task List](docs/v2.0.0-beta1/TASKS.md#get-task-list)
+- [Task Check-In](docs/v2.0.0-beta1/TASKS.md#task-check-in)
+- [Task Check-Out](docs/v2.0.0-beta1/TASKS.md#task-check-out)
+
+### Migration
+- [Migration Guide](docs/v2.0.0-beta1/MIGRATION-GUIDE.md)
+- [Key Architectural Changes](docs/v2.0.0-beta1/MIGRATION-GUIDE.md#key-architectural-changes)
+- [Method Mapping Reference](docs/v2.0.0-beta1/MIGRATION-GUIDE.md#method-mapping-reference)
+- [Step-by-Step Migration Example](docs/v2.0.0-beta1/MIGRATION-GUIDE.md#step-by-step-migration-example)
+- [Summary of Benefits](docs/v2.0.0-beta1/MIGRATION-GUIDE.md#summary-of-benefits)
 
 ---
 
